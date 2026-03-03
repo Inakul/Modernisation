@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A1 Legacy Modernisation Services</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; color: #1E293B; background: #fff; max-width: 816px; margin: 0 auto; }
+
+  .page { padding: 48px; min-height: 1056px; position: relative; }
+
+  /* Header */
+  .header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 3px solid #0891B2; }
+  .header-left h1 { font-size: 28px; font-weight: 700; color: #1E2761; line-height: 1.2; }
+  .header-left p { font-size: 13px; color: #0891B2; font-weight: 600; margin-top: 4px; letter-spacing: 1px; text-transform: uppercase; }
+  .header-right { text-align: right; }
+  .header-right .brand { font-size: 24px; font-weight: 700; color: #1E2761; }
+  .header-right .tagline { font-size: 11px; color: #64748B; margin-top: 2px; }
+
+  /* Hero section */
+  .hero { background: linear-gradient(135deg, #1E2761 0%, #0F1638 100%); color: white; padding: 24px 28px; border-radius: 8px; margin-bottom: 24px; }
+  .hero h2 { font-size: 18px; font-weight: 600; margin-bottom: 8px; color: #06B6D4; }
+  .hero p { font-size: 13px; line-height: 1.6; color: #CADCFC; }
+  .hero .stat-row { display: flex; gap: 24px; margin-top: 16px; }
+  .hero .stat { text-align: center; flex: 1; }
+  .hero .stat .num { font-size: 28px; font-weight: 700; color: #06B6D4; }
+  .hero .stat .label { font-size: 10px; color: #94A3B8; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* Two column layout */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+
+  /* Cards */
+  .card { background: #F8FAFC; border-radius: 6px; padding: 18px 20px; border-left: 4px solid #0891B2; }
+  .card h3 { font-size: 13px; font-weight: 700; color: #1E2761; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .card ul { list-style: none; padding: 0; }
+  .card li { font-size: 12px; line-height: 1.6; padding: 3px 0; padding-left: 14px; position: relative; color: #475569; }
+  .card li::before { content: "\2022"; position: absolute; left: 0; color: #0891B2; font-weight: bold; }
+
+  /* Services table */
+  .services { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 12px; }
+  .services th { background: #1E2761; color: white; padding: 10px 12px; text-align: left; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .services td { padding: 10px 12px; border-bottom: 1px solid #E2E8F0; }
+  .services tr:nth-child(even) td { background: #F8FAFC; }
+  .services .highlight { color: #0891B2; font-weight: 600; }
+
+  /* CTA */
+  .cta { background: #F0FDFA; border: 2px solid #0891B2; border-radius: 8px; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+  .cta-left h3 { font-size: 15px; font-weight: 700; color: #1E2761; margin-bottom: 4px; }
+  .cta-left p { font-size: 12px; color: #475569; }
+  .cta-right { text-align: right; }
+  .cta-right .price { font-size: 22px; font-weight: 700; color: #0891B2; }
+  .cta-right .duration { font-size: 11px; color: #64748B; }
+
+  /* Advantages strip */
+  .advantages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .adv { text-align: center; padding: 14px 10px; background: white; border: 1px solid #E2E8F0; border-radius: 6px; }
+  .adv .icon { font-size: 22px; margin-bottom: 6px; }
+  .adv h4 { font-size: 11px; font-weight: 700; color: #1E2761; margin-bottom: 3px; text-transform: uppercase; }
+  .adv p { font-size: 10px; color: #64748B; line-height: 1.4; }
+
+  /* Footer */
+  .footer { position: absolute; bottom: 24px; left: 48px; right: 48px; display: flex; justify-content: space-between; font-size: 10px; color: #94A3B8; border-top: 1px solid #E2E8F0; padding-top: 12px; }
+
+  @media print {
+    body { max-width: none; }
+    .page { padding: 36px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="header-left">
+      <h1>Legacy Application<br>Modernisation</h1>
+      <p>AI-Assisted \u2022 Infrastructure-Led \u2022 Risk-Managed</p>
+    </div>
+    <div class="header-right">
+      <div class="brand">A1</div>
+      <div class="tagline">Your Modernisation Partner</div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h2>The Problem</h2>
+    <p>Legacy IBM i (AS400) applications power critical business operations across Australia. But the developers who built them are retiring, maintenance costs are rising, and these systems are increasingly disconnected from modern cloud platforms. AI coding agents have now made modernisation economically viable for the first time.</p>
+    <div class="stat-row">
+      <div class="stat"><div class="num">$1.5T</div><div class="label">Global legacy maintenance cost</div></div>
+      <div class="stat"><div class="num">95%</div><div class="label">of ATM transactions run on COBOL</div></div>
+      <div class="stat"><div class="num">16.8%</div><div class="label">Modernisation market CAGR</div></div>
+      <div class="stat"><div class="num">60-75%</div><div class="label">Potential infra cost savings</div></div>
+    </div>
+  </div>
+
+  <div class="advantages">
+    <div class="adv">
+      <div class="icon">\u{1F3E2}</div>
+      <h4>We Already Host You</h4>
+      <p>We run your infrastructure daily. No ramp-up, no access negotiations.</p>
+    </div>
+    <div class="adv">
+      <div class="icon">\u{1F916}</div>
+      <h4>AI-First Approach</h4>
+      <p>AI agents analyse your codebase in weeks, not months. Faster, cheaper discovery.</p>
+    </div>
+    <div class="adv">
+      <div class="icon">\u{1F6E1}</div>
+      <h4>Zero Disruption</h4>
+      <p>Discovery runs alongside BAU. Your systems stay live throughout.</p>
+    </div>
+  </div>
+
+  <table class="services">
+    <tr>
+      <th>Service</th>
+      <th>What You Get</th>
+      <th>Duration</th>
+      <th>Investment</th>
+    </tr>
+    <tr>
+      <td><strong>Modernisation Assessment</strong></td>
+      <td>High-level legacy estate review, quick wins, risk summary</td>
+      <td>1\u20132 weeks</td>
+      <td class="highlight">$15K\u2013$25K</td>
+    </tr>
+    <tr>
+      <td><strong>Discovery Workshop</strong></td>
+      <td>AI-assisted deep-dive, dependency mapping, full roadmap</td>
+      <td>4 weeks</td>
+      <td class="highlight">$35K\u2013$50K</td>
+    </tr>
+    <tr>
+      <td><strong>Advisory Retainer</strong></td>
+      <td>Ongoing strategic guidance through modernisation execution</td>
+      <td>6\u201312 months</td>
+      <td class="highlight">$5K\u2013$15K/mo</td>
+    </tr>
+    <tr>
+      <td><strong>Managed Modernisation</strong></td>
+      <td>Full program management with development partner execution</td>
+      <td>6\u201324 months</td>
+      <td class="highlight">Project-based</td>
+    </tr>
+  </table>
+
+  <div class="two-col">
+    <div class="card">
+      <h3>What We Analyse</h3>
+      <ul>
+        <li>Application architecture and dependencies</li>
+        <li>Business logic and data flows</li>
+        <li>Integration touchpoints (SAP, Azure, etc.)</li>
+        <li>Infrastructure and LPAR configuration</li>
+        <li>Workforce and knowledge risks</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What You Receive</h3>
+      <ul>
+        <li>Complete application inventory and dependency map</li>
+        <li>Modernisation options with pros/cons/costs</li>
+        <li>Phased roadmap with clear decision gates</li>
+        <li>Risk register and mitigation plan</li>
+        <li>Executive-ready recommendation presentation</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="cta-left">
+      <h3>Start with a Modernisation Assessment</h3>
+      <p>Low commitment. High clarity. Get a clear picture of your legacy estate in 2 weeks.</p>
+    </div>
+    <div class="cta-right">
+      <div class="price">From $15K</div>
+      <div class="duration">1\u20132 week engagement</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>A1  |  Melbourne, Australia  |  Confidential</span>
+    <span>Contact: Invash, Service Delivery Manager</span>
+  </div>
+
+</div>
+</body>
+</html>

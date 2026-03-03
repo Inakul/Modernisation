@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# LibreOffice lock files
+.~lock.*
+
+# Claude context (local only)
+context/
+
+# Temporary files
+*.tmp
+~$*
